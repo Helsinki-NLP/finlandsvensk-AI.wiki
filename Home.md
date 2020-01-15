@@ -5,6 +5,7 @@
 # Länkar
 
 * fiskmö: https://blogs.helsinki.fi/fiskmo-project/
+* Mozillas Common Voice tjänst för att underlätta utvecklandet av röststyrning på sitt eget språk (kanske t.o.m. dialekt). https://voice.mozilla.org/sv-SE
 * Lösningar som används bl.a. av synskadade, t.ex. Kolibre rf ([kolibre.org](http://kolibre.org/)) som utvecklar en internetbaserad talboksspelare och en tillhörande serverlösning, allt publicerat som öppen källkod. Daisy-online standarden.
 * Samuel talsyntes på finlandssvenska: https://www.acapela-group.com/demos/
 * Kodklubben.fi, en eftermiddagsklubb för 9-11 åringar. Se också koodikerho.fi, ungefär samma på finska. Läromaterialet är publicerat under en Creative Commons lisens.
